@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PortFolio Morgan MINBIELLE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=5" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="top-bar">
+        <p class="top-bar__label">PortFolio Morgan MINBIELLE</p>
+        <div class="top-bar__actions">
+          <div class="accent-picker" role="group" aria-label="Couleur d'accentuation">
+            <button
+              type="button"
+              class="btn-icon btn-accent"
+              data-accent="orange"
+              aria-label="Accent orange"
+              aria-pressed="false"
+              style="--swatch: #e28743"
+            >
+              <span class="btn-accent__swatch" aria-hidden="true"></span>
+            </button>
+            <button
+              type="button"
+              class="btn-icon btn-accent"
+              data-accent="green"
+              aria-label="Accent vert"
+              aria-pressed="true"
+              style="--swatch: #6ee7b7"
+            >
+              <span class="btn-accent__swatch" aria-hidden="true"></span>
+            </button>
+            <button
+              type="button"
+              class="btn-icon btn-accent"
+              data-accent="blue"
+              aria-label="Accent bleu"
+              aria-pressed="false"
+              style="--swatch: #2596be"
+            >
+              <span class="btn-accent__swatch" aria-hidden="true"></span>
+            </button>
+          </div>
+          <button type="button" class="btn-icon" id="themeToggle" aria-label="Basculer thème clair / sombre">
+            <span class="btn-icon__sun" aria-hidden="true">☀</span>
+            <span class="btn-icon__moon" aria-hidden="true">☽</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="bento" id="bento">
+        <article class="card card--hero" data-tilt>
+          <div class="card__glow" aria-hidden="true"></div>
+          <p class="eyebrow">Chef de projet technique</p>
+          <h1 class="card__title"><a class="card__title-link" href="https://morgan-minbielle.github.io/CV/" target="_blank" rel="noopener noreferrer" aria-label="CV de Morgan MINBIELLE">Morgan MINBIELLE</a></h1>
+          <a class="contact__mail" href="mailto:morgan.minbielle@outlook.fr">morgan.minbielle@outlook.fr</a>
+          <p class="card__lead">
+            Chef de projet technique au sein du pôle SI Enseignement de la DSI de <abbr title="École Polytechnique">l'X</abbr>, j’assure la coordination complète des projets Web, qu'il s'agisse de développements internes ou d’intégrations de solutions sur étagère.
+          </p>
+          <p class="card__lead">
+            Mon rôle est de transformer les besoins métiers (via des <abbr title="Fiches d'Expression de Besoins">FEB</abbr>) en réalités techniques : je coordonne le chiffrage avec les équipes de développement, pilote les cycles de production et de recette, et assure l'interface entre les AMOA et les développeurs via nos outils de suivi.
+          </p>
+          <p class="card__lead">
+            Mon expérience inclut également la gestion de projets complexes à forte criticité, comme la migration du SGBD de la BCX, où j'ai participé à la rédaction du cahier des charges et au processus d'appel d'offres.
+          </p>
+          <div class="hero__meta">
+            <span class="pill">Cahier des charges &amp; planification</span>
+            <span class="pill">Suivi des projets</span>
+            <span class="pill">Livraisons &amp; support</span>
+          </div>
+        </article>
+
+        <article class="card card--stat" data-tilt>
+          <p class="stat__value" data-career-start="2020-01-01">0 n</p>
+          <p class="stat__label">années d’expérience IT</p>
+        </article>
+
+        <article class="card card--scope" data-tilt>
+          <h2 class="card__h">Périmètre</h2>
+          <ul class="list-check">
+            <li>Portefeuille d'applications du SI Enseignements &amp; Bibliothèque</li>
+            <li>Ateliers avec AMOA et équipes de développement</li>
+            <li>Suivi des créneaux de projets &amp; des livraisons</li>
+            <li>Suivi des FEB &amp; des incidents</li>
+          </ul>
+        </article>
+
+        <article class="card card--stack" data-tilt>
+          <h2 class="card__h">Outils &amp; écosystème de travail</h2>
+          <div class="tags" id="tagCloud" aria-label="Outils et écosystème de travail">
+            <span class="tag tag--accent" style="--d: 0.25s">Cursor</span>
+            <span class="tag tag--accent" style="--d: 0,25s">DBeaver</span>
+            <span class="tag tag--accent" style="--d: 0.25s">Draw.io</span>
+            <span class="tag " style="--d: 0.50s">FileSender</span>
+            <span class="tag" style="--d: 0.50s">Filezilla</span>
+            <span class="tag" style="--d: 0.50s">FreeMind</span>
+            <span class="tag" style="--d: 0.50s">GanttProject</span>
+            <span class="tag tag--accent" style="--d: 0.25s">GitHub</span>
+            <span class="tag tag--accent" style="--d: 0.25s">GitLab</span>
+            <span class="tag" style="--d: 0.50s">Git Bash</span>
+            <span class="tag" style="--d: 0.50s">LDAPAdmin</span>
+            <span class="tag" style="--d: 0.50s">MAMP</span>
+            <span class="tag tag--accent" style="--d: 0.25s">PHPStorm</span>
+            <span class="tag" style="--d: 0.50s">Plateforme de tickets</span>
+            <span class="tag" style="--d: 0.50s">PostMan</span>
+            <span class="tag tag--accent" style="--d: 0.25s">Tabby Tab</span>
+            <span class="tag" style="--d: 0.75s">Tchap</span>
+            <span class="tag" style="--d: 0.75s">Visio</span>
+            <span class="tag" style="--d: 0.75s">Visual Studio Code</span>
+            <span class="tag" style="--d: 0.75s">WampServer</span>
+            <span class="tag" style="--d: 0.75s">Whaller</span>
+          </div>
+        </article>
+
+        <article class="card card--timeline" data-tilt>
+          <h2 class="card__h">Parcours</h2>
+          <ol class="timeline">
+            <li>
+              <span class="timeline__year">2025 —</span>
+              <strong>Chef de projet technique</strong> · gestion de bases de données · gestion de projets SI Enseignements &amp; Bibliothèque
+            </li>
+            <li>
+              <span class="timeline__year">2023 —</span>
+              <strong>Lead developper</strong> · projets SI Enseignements &amp; chefferie de projet Bibliothèque
+            </li>
+            <li>
+              <span class="timeline__year">2020 —</span>
+              <strong>Alternant développeur</strong> · développement et maintenance de projets SI Enseignements &amp; Bibliothèque
+            </li>
+          </ol>
+        </article>
+
+        <article class="card card--highlight" data-tilt>
+          <h2 class="card__h">Diplômes</h2>
+          <ul class="certs">
+            <li><abbr title="Mastère Ingénieur en Développement de Logiciels (ETGL) au centre de formation CFA AFORP d'Issy-lesMoulineaux. En alternance à l'École Polytechnique.">Mastère Expert Technique en Génie Logiciel</abbr></li>
+            <li><abbr title="Licence 3 Professionnelle Métiers de l'Informatique: Conception, Développement et Tests Logiciels Parcours Sécurité des Données à L'Université Paris-Est Créteil (UPEC). En alternance à l'École Polytechnique.">Licence Professionnelle Informatique</abbr></li>
+            <li><abbr title="Diplôme Universitaire de Technologique Informatique à l'Université Paris 13 (Université Sorbonne Paris Nord).">DUT Informatique</abbr></li>
+            <li><abbr title="Baccalauréat Scientifiqueoption Science de l'Ingénieur (SI), Informatique et Science du Numérique (ISN) et Latin au Lycée Maximilien Perret à Alfortville.">Bac S</abbr></li>
+          </ul>
+        </article>
+
+        <article class="card card--certs" data-tilt>
+          <a
+            class="github-link"
+            href="https://github.com/morgan-minbielle"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Profil GitHub de Morgan MINBIELLE"
+          >
+            <svg class="github-link__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="#000"
+                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"
+              />
+            </svg>
+          </a>
+        </article>
+
+        <article class="card card--contact" data-tilt>
+          <h2 class="card__h">Loisirs</h2>
+          <ul class="hobbies">
+            <li class="hobby">
+              <span class="hobby__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="5.5" cy="17.5" r="3.5"/>
+                  <circle cx="18.5" cy="17.5" r="3.5"/>
+                  <path d="M9 17.5h6M5.5 14V8l4-4 4 4v6"/>
+                </svg>
+              </span>
+              <span class="hobby__label">Vélo</span>
+            </li>
+            <li class="hobby">
+              <span class="hobby__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 15h16M5 15l2-8h10l2 8"/>
+                  <path d="M7 15v3M17 15v3"/>
+                  <path d="M9 11h6"/>
+                </svg>
+              </span>
+              <span class="hobby__label">Sports mécaniques</span>
+            </li>
+            <li class="hobby">
+              <span class="hobby__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 7h4l2-2h4l2 2h4v12H4V7z"/>
+                  <circle cx="12" cy="13" r="3.5"/>
+                </svg>
+              </span>
+              <span class="hobby__label">Photographie</span>
+            </li>
+          </ul>
+        </article>
+      </main>
+
+      <footer class="footer">
+        <p>PortFolio de Morgan MINBIELLE - <time id="footerYear">2026</time></p>
+      </footer>
+    </div>
+
+    <script src="app.js?v=3"></script>
+  </body>
+</html>
