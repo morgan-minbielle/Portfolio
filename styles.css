@@ -54,10 +54,46 @@ body {
 
 abbr {
   transition: color 0.25s ease;
+  text-decoration: underline dotted;
+  text-decoration-color: color-mix(in srgb, var(--accent) 55%, transparent);
+  text-underline-offset: 0.18em;
+  cursor: help;
 }
 
-abbr:hover {
+abbr:hover,
+abbr[aria-describedby] {
   color: var(--accent);
+}
+
+@media (pointer: coarse) {
+  abbr[title] {
+    cursor: pointer;
+  }
+}
+
+.abbr-tip {
+  position: fixed;
+  z-index: 1000;
+  max-width: min(280px, calc(100vw - 2rem));
+  padding: 0.55rem 0.85rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--text);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  pointer-events: none;
+  transform: translate(-50%, calc(-100% - 10px));
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.15s ease, visibility 0.15s ease;
+}
+
+.abbr-tip.is-visible {
+  opacity: 1;
+  visibility: visible;
 }
 
 .page {
@@ -479,7 +515,7 @@ abbr:hover {
 }
 
 .github-link__icon path {
-  fill: #000;
+  fill: var(--text);
   transition: fill 0.25s ease;
 }
 

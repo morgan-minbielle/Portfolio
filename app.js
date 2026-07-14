@@ -238,10 +238,99 @@
     el.textContent = year;
   }
 
+  function initAbbrTips() {
+    const isCoarse =
+      window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
+    if (!isCoarse) return;
+
+    const abbrs = document.querySelectorAll("abbr[title]");
+    if (!abbrs.length) return;
+
+    const tip = document.createElement("div");
+    tip.className = "abbr-tip";
+    tip.id = "abbr-tip-live";
+    tip.setAttribute("role", "tooltip");
+    document.body.appendChild(tip);
+
+    let activeAbbr = null;
+
+    function hideTip() {
+      tip.classList.remove("is-visible");
+      if (activeAbbr) {
+        activeAbbr.removeAttribute("aria-describedby");
+        activeAbbr = null;
+      }
+    }
+
+    function positionTip(abbr) {
+      const rect = abbr.getBoundingClientRect();
+      const tipRect = tip.getBoundingClientRect();
+      const margin = 16;
+      const halfW = tipRect.width / 2;
+      const left = Math.max(
+        margin + halfW,
+        Math.min(window.innerWidth - margin - halfW, rect.left + rect.width / 2)
+      );
+
+      tip.style.left = `${left}px`;
+      tip.style.top = `${rect.top}px`;
+    }
+
+    function showTip(abbr) {
+      const text = abbr.getAttribute("title");
+      if (!text) return;
+
+      if (activeAbbr === abbr && tip.classList.contains("is-visible")) {
+        hideTip();
+        return;
+      }
+
+      activeAbbr = abbr;
+      tip.textContent = text;
+      tip.classList.add("is-visible");
+      abbr.setAttribute("aria-describedby", tip.id);
+      requestAnimationFrame(() => positionTip(abbr));
+    }
+
+    abbrs.forEach((abbr) => {
+      abbr.setAttribute("tabindex", "0");
+
+      abbr.addEventListener("click", (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        showTip(abbr);
+      });
+
+      abbr.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          showTip(abbr);
+        }
+      });
+    });
+
+    document.addEventListener("click", (event) => {
+      if (!event.target.closest("abbr[title]")) hideTip();
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") hideTip();
+    });
+
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (activeAbbr) hideTip();
+      },
+      { passive: true }
+    );
+  }
+
   initTheme();
   initAccent();
   initReveal();
   initCounter();
   initTilt();
   initFooterYear();
+  initAbbrTips();
 })();
