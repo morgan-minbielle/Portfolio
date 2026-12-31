@@ -4,13 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>PortFolio Morgan MINBIELLE</title>
+    <link rel="icon" type="image/png" sizes="500x500" href="assets/images/favicon.png?v=1" />
+    <link rel="shortcut icon" type="image/png" href="assets/images/favicon.png?v=1" />
+    <link rel="apple-touch-icon" href="assets/images/favicon.png?v=1" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=7" />
+    <link rel="stylesheet" href="assets/css/styles.css?v=8" />
   </head>
   <body>
     <div class="page">
@@ -148,10 +151,65 @@
         <article class="card card--highlight" data-tilt>
           <h2 class="card__h">Diplômes</h2>
           <ul class="certs">
-            <li><abbr title="Mastère Ingénieur en Développement de Logiciels (ETGL) au centre de formation CFA AFORP d'Issy-lesMoulineaux. En alternance à l'École Polytechnique.">Mastère Expert Technique en Génie Logiciel</abbr></li>
-            <li><abbr title="Licence 3 Professionnelle Métiers de l'Informatique: Conception, Développement et Tests Logiciels Parcours Sécurité des Données à L'Université Paris-Est Créteil (UPEC). En alternance à l'École Polytechnique.">Licence Professionnelle Informatique</abbr></li>
-            <li><abbr title="Diplôme Universitaire de Technologique Informatique à l'Université Paris 13 (Université Sorbonne Paris Nord).">DUT Informatique</abbr></li>
-            <li><abbr title="Baccalauréat Scientifiqueoption Science de l'Ingénieur (SI), Informatique et Science du Numérique (ISN) et Latin au Lycée Maximilien Perret à Alfortville.">Bac S</abbr></li>
+            <li>
+              <abbr title="Mastère Ingénieur en Développement de Logiciels (ETGL) au centre de formation CFA AFORP d'Issy-lesMoulineaux. En alternance à l'École Polytechnique.">Mastère Expert Technique en Génie Logiciel</abbr>
+              <span class="cert__actions">
+                <a class="cert__link cert__link--badge" href="assets/pdf/toeic-mastere.pdf" target="_blank" rel="noopener noreferrer" title="Voir l'attestation TOEIC (PDF)" aria-label="Voir l'attestation TOEIC du Mastère (PDF)">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="8" r="5"/>
+                    <path d="M9 12.5 7 22l5-2.5L17 22l-2-9.5"/>
+                  </svg>
+                  <span class="cert__badge">TOEIC</span>
+                </a>
+                <a class="cert__link" href="assets/pdf/diplome-mastere.pdf" target="_blank" rel="noopener noreferrer" title="Voir le diplôme (PDF)" aria-label="Voir le diplôme du Mastère (PDF)">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="8" y1="13" x2="16" y2="13"/>
+                    <line x1="8" y1="17" x2="13" y2="17"/>
+                  </svg>
+                </a>
+              </span>
+            </li>
+            <li>
+              <abbr title="Licence 3 Professionnelle Métiers de l'Informatique: Conception, Développement et Tests Logiciels Parcours Sécurité des Données à L'Université Paris-Est Créteil (UPEC). En alternance à l'École Polytechnique.">Licence Professionnelle Informatique</abbr>
+              <span class="cert__actions">
+                <a class="cert__link" href="assets/pdf/diplome-licence-professionnelle.pdf" target="_blank" rel="noopener noreferrer" title="Voir le diplôme (PDF)" aria-label="Voir le diplôme de Licence Professionnelle (PDF)">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="8" y1="13" x2="16" y2="13"/>
+                    <line x1="8" y1="17" x2="13" y2="17"/>
+                  </svg>
+                </a>
+              </span>
+            </li>
+            <li>
+              <abbr title="Diplôme Universitaire de Technologique Informatique à l'Université Paris 13 (Université Sorbonne Paris Nord).">DUT Informatique</abbr>
+              <span class="cert__actions">
+                <a class="cert__link" href="assets/pdf/diplome-dut.pdf" target="_blank" rel="noopener noreferrer" title="Voir le diplôme (PDF)" aria-label="Voir le diplôme du DUT Informatique (PDF)">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="8" y1="13" x2="16" y2="13"/>
+                    <line x1="8" y1="17" x2="13" y2="17"/>
+                  </svg>
+                </a>
+              </span>
+            </li>
+            <li>
+              <abbr title="Baccalauréat Scientifiqueoption Science de l'Ingénieur (SI), Informatique et Science du Numérique (ISN) et Latin au Lycée Maximilien Perret à Alfortville.">Bac S</abbr>
+              <span class="cert__actions">
+                <a class="cert__link" href="assets/pdf/diplome-baccalaureat.pdf" target="_blank" rel="noopener noreferrer" title="Voir le diplôme (PDF)" aria-label="Voir le diplôme du Bac S (PDF)">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="8" y1="13" x2="16" y2="13"/>
+                    <line x1="8" y1="17" x2="13" y2="17"/>
+                  </svg>
+                </a>
+              </span>
+            </li>
           </ul>
         </article>
 
@@ -212,6 +270,6 @@
       </footer>
     </div>
 
-    <script src="app.js?v=4"></script>
+    <script src="assets/js/app.js?v=4"></script>
   </body>
 </html>
